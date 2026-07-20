@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "96568216147",
+    "project_id": "ride-sharing-f1bc6",
+    "storage_bucket": "ride-sharing-f1bc6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:96568216147:android:1260bece6aa51b8c6294a6",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAo3kRY2QGDm5sMgxGMWaNt61v5VgXkGBg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
